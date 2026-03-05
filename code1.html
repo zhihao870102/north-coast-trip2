@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>北海岸兩天一夜微旅行</title>
+    <style>
+        :root {
+            --primary-color: #0077b6;
+            --secondary-color: #00b4d8;
+            --bg-color: #f8f9fa;
+            --text-color: #333;
+            --card-bg: #ffffff;
+        }
+        body {
+            font-family: 'Helvetica Neue', Arial, 'LiHei Pro', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+            letter-spacing: 2px;
+        }
+        header p {
+            margin-top: 10px;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .badge {
+            display: inline-block;
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin-top: 15px;
+            font-size: 0.9rem;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+        .day-section {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .day-title {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .timeline {
+            list-style-type: none;
+            padding: 0;
+            position: relative;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: #e0e0e0;
+        }
+        .timeline-item {
+            position: relative;
+            padding-left: 50px;
+            margin-bottom: 25px;
+        }
+        .timeline-item::before {
+            content: '📍';
+            position: absolute;
+            left: 11px;
+            top: 0;
+            background-color: var(--card-bg);
+            font-size: 1.2rem;
+        }
+        .time {
+            font-weight: bold;
+            color: var(--secondary-color);
+            display: block;
+            margin-bottom: 5px;
+        }
+        .location {
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .desc {
+            color: #666;
+            font-size: 0.95rem;
+            margin: 0;
+        }
+        .highlight {
+            background-color: #fff3cd;
+            padding: 2px 5px;
+            border-radius: 4px;
+            color: #856404;
+            font-weight: bold;
+        }
+        .hotel-facilities {
+            background-color: #e8f4f8;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+        .hotel-facilities ul {
+            margin: 10px 0 0 0;
+            padding-left: 20px;
+            color: #444;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌊 北海岸兩天一夜放鬆之旅</h1>
+    <p>2026 / 03 / 07 - 03 / 08</p>
+    <div class="badge">👥 團體人數：8 人 (精緻小團)</div>
+</header>
+
+<div class="container">
+    <div class="day-section">
+        <h2 class="day-title">📅 3/7 (六) ｜ 藝文與海濱漫步</h2>
+        <ul class="timeline">
+            <li class="timeline-item">
+                <span class="time">12:00</span>
+                <div class="location">台北車站集合出發</div>
+                <p class="desc">請大家準時抵達，搭乘捷運前往圓山站。</p>
+            </li>
+            <li class="timeline-item">
+                <span class="time">12:30 - 15:00</span>
+                <div class="location">北美館 & MAJI MAJI 集食行樂 (午餐)</div>
+                <p class="desc">在花博園區自由挑選異國美食，8人同行找座位相當方便，飯後可逛逛美術館或市集。</p>
+            </li>
+            <li class="timeline-item">
+                <span class="time">15:30 - 17:00</span>
+                <div class="location">淡水老街 (下午茶點心)</div>
+                <p class="desc">搭乘捷運至淡水。推薦品嚐阿給、魚酥、現烤古早味蛋糕。</p>
+            </li>
+            <li class="timeline-item">
+                <span class="time">18:00 - 19:00</span>
+                <div class="location">老梅綠石槽 & 景觀咖啡廳</div>
+                <p class="desc">轉乘公車前往。推薦在周邊的海灣咖啡廳稍作休息，店內有多款優質的手沖咖啡與無糖茶飲可供選擇，搭配北海岸傍晚的迷人海岸線最剛好。</p>
+            </li>
+            <li class="timeline-item">
+                <span class="time">19:15 - 20:00</span>
+                <div class="location">金山老街 (晚餐)</div>
+                <p class="desc">必吃金山廟口鴨肉，8人剛好湊一桌拿菜最熱鬧，吃飽喝足準備前往飯店。</p>
+            </li>
+            <li class="timeline-item">
+                <span class="time">20:00 <span class="highlight">重要集合</span></span>
+                <div class="location">金山麥當勞 搭乘接駁車</div>
+                <p class="desc">請全員務必準時於麥當勞門口集合，搭乘 20:00 的飯店接駁車前往住宿地。</p>
+            </li>
+        </ul>
+    </div>
+
+    <div class="day-section">
+        <h2 class="day-title">📅 3/8 (日) ｜ 溫泉度假與悠閒時光</h2>
+        <ul class="timeline">
+            <li class="timeline-item">
+                <span class="time">09:00 - 12:00</span>
+                <div class="location">享受飯店休閒設施</div>
+                <p class="desc">睡到自然醒，享用完早餐後，自由使用飯店豐富設施。</p>
+                <div class="hotel-facilities">
+                    <strong>✨ 推薦飯店設施：</strong>
+                    <ul>
+                        <li><strong>♨️ 露天風呂與溫泉：</strong> 金山特有的溫泉，適合早晨泡湯舒緩前一天的疲憊。</li>
+                        <li><strong>🏋️‍♀️ 健身房：</strong> 除了有氧設備外，備有啞鈴與多功能重量訓練機等阻力訓練器材，出遊也能維持訓練習慣。</li>
+                        <li><strong>💦 SPA 水療區：</strong> 包含氣泡按摩浴、水柱衝擊池，放鬆肩頸。</li>
+                        <li><strong>🏓 交誼空間：</strong> 8人包下桌球檯或借款桌遊在大廳同樂非常適合。</li>
+                    </ul>
+                </div>
+            </li>
+            <li class="timeline-item">
+                <span class="time">12:00 - 14:30</span>
+                <div class="location">飯店內午餐 & 自由活動</div>
+                <p class="desc">辦理退房後，直接在飯店的餐廳享用午餐，省去移動的麻煩，並在園區內拍大合照。</p>
+            </li>
+            <li class="timeline-item">
+                <span class="time">15:00 <span class="highlight">賦歸</span></span>
+                <div class="location">搭乘接駁車 返回台北車站</div>
+                <p class="desc">搭乘飯店接駁車直接返回台北車站，帶著滿滿的回憶結束旅程！</p>
+            </li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    <p>溫馨提醒：請記得攜帶悠遊卡（搭乘捷運公車使用）、雨具、個人藥品及保暖衣物。</p>
+</footer>
+
+</body>
+</html>
